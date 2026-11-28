@@ -1,0 +1,7 @@
+[project]
+name = "temporal-hello"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "temporalio>=1.37.0",
+]
